@@ -137,7 +137,7 @@
                 "language": "Rust",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-22T15:36:45Z",
-                "open_issues": 140,
+                "open_issues": 141,
                 "owner": "AFLplusplus",
                 "repo": "LibAFL",
                 "stars": 2695,
@@ -424,8 +424,8 @@
                 "id": 44087204,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T15:08:22Z",
-                "open_issues": 659,
+                "last_commit": "2026-11-27T18:39:29Z",
+                "open_issues": 658,
                 "owner": "google",
                 "repo": "syzkaller",
                 "stars": 6425,
@@ -1766,7 +1766,7 @@
                 "open_issues": 4,
                 "owner": "eth-sri",
                 "repo": "ilf",
-                "stars": 155,
+                "stars": 154,
                 "topics": [
                   "blockchain",
                   "fuzzing",
@@ -1901,7 +1901,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T15:36:02.492Z",
+    "last_updated": "2026-11-28T14:32:08.552Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Fuzzing(or Fuzz Testing) for software security",
