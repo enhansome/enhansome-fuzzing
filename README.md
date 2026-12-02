@@ -627,8 +627,8 @@ A curated collection of open-source fuzzing tools, grouped by their primary test
 
 ### File
 
-* [AFL++](https://github.com/AFLplusplus/AFLplusplus) ⭐ 6,920 | 🐛 21 | 🌐 C | 📅 2026-11-27 (2019) - A superior fork to Google's AFL with more speed, more and better mutations, more and better instrumentation, and custom module support.
-* [LibAFL](https://github.com/AFLplusplus/LibAFL) ⭐ 2,696 | 🐛 143 | 🌐 Rust | 📅 2026-11-22 (2022) - A Rust framework for building custom fuzzers from reusable components, with support for multiple platforms and scaling across cores and machines.
+* [AFL++](https://github.com/AFLplusplus/AFLplusplus) ⭐ 6,921 | 🐛 24 | 🌐 C | 📅 2026-11-27 (2019) - A superior fork to Google's AFL with more speed, more and better mutations, more and better instrumentation, and custom module support.
+* [LibAFL](https://github.com/AFLplusplus/LibAFL) ⭐ 2,697 | 🐛 144 | 🌐 Rust | 📅 2026-11-22 (2022) - A Rust framework for building custom fuzzers from reusable components, with support for multiple platforms and scaling across cores and machines.
 * [Driller](https://github.com/shellphish/driller) ⭐ 988 | 🐛 37 | 🌐 Python | 📅 2025-03-24 (2016) - A hybrid fuzzer that augments AFL with selective symbolic execution using angr to generate inputs for paths that fuzzing cannot reach.
 * [Angora](https://github.com/AngoraFuzzer/Angora) ⭐ 958 | 🐛 41 | 🌐 C++ | 📅 2022-07-18 (2018) - A mutation-based coverage guided fuzzer that increases branch coverage by solving path constraints without symbolic execution.
 * [QSYM](https://github.com/sslab-gatech/qsym) ⚠️ Archived (2018) - A concolic execution engine designed for hybrid fuzzing that works with AFL to generate inputs for new execution paths.
@@ -645,7 +645,7 @@ A curated collection of open-source fuzzing tools, grouped by their primary test
 
 ### Kernel
 
-* [syzkaller](https://github.com/google/syzkaller) ⭐ 6,424 | 🐛 663 | 🌐 Go | 📅 2026-11-30 (2015) - An unsupervised coverage-guided kernel fuzzer supporting FreeBSD, Fuchsia, gVisor, Linux, NetBSD, OpenBSD, and Windows.
+* [syzkaller](https://github.com/google/syzkaller) ⭐ 6,424 | 🐛 662 | 🌐 Go | 📅 2026-12-01 (2015) - An unsupervised coverage-guided kernel fuzzer supporting FreeBSD, Fuchsia, gVisor, Linux, NetBSD, OpenBSD, and Windows.
 * [Trinity](https://github.com/kernelslacker/trinity) ⭐ 909 | 🐛 1 | 🌐 C | 📅 2026-11-30 (2012) - A Linux system call fuzzer that generates semi-intelligent random arguments to syscalls, including valid file descriptors, flags, and range-biased values.
 * [kAFL](https://github.com/rub-syssec/kafl) ⭐ 596 | 🐛 15 | 🌐 Python | 📅 2019-01-10 (2017) - A hardware-assisted x86-64 VM kernel fuzzing framework with performant VM reloads for finding OS kernel vulnerabilities.
 * [DIFUZE](https://github.com/ucsb-seclab/difuze) ⭐ 387 | 🐛 7 | 🌐 C++ | 📅 2022-04-30 (2017) - An interface-aware fuzzer for Linux kernel drivers that automatically recovers ioctl interfaces via LLVM analysis and generates targeted test cases.
@@ -719,7 +719,7 @@ A curated collection of open-source fuzzing tools, grouped by their primary test
 
 ### Hardware & Microarchitecture
 
-* [DifuzzRTL](https://github.com/compsec-snu/difuzz-rtl) ⭐ 103 | 🐛 2 | 🌐 Verilog | 📅 2024-05-27 - A differential fuzz testing approach for CPU verification.
+* [DifuzzRTL](https://github.com/compsec-snu/difuzz-rtl) ⭐ 102 | 🐛 2 | 🌐 Verilog | 📅 2024-05-27 - A differential fuzz testing approach for CPU verification.
 * [MorFuzz](https://github.com/sycuricon/MorFuzz) ⭐ 52 | 🐛 1 | 🌐 Verilog | 📅 2025-04-22 - A generic RISC-V processor fuzzing framework that can efficiently detect software triggerable functional bugs.
 * [SpecFuzz](https://github.com/tudinfse/SpecFuzz) ⭐ 32 | 🐛 0 | 🌐 C++ | 📅 2020-02-20 - A tool that exposes speculative execution paths through software instrumentation so fuzzers can detect Spectre-type vulnerabilities in programs.
 * [Transynther](https://github.com/vernamlab/Medusa) ⭐ 20 | 🐛 0 | 📅 2020-07-14 - Automatically generates and tests building blocks for Meltdown attacks with various faults and microcode assists.
@@ -748,4 +748,4 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
