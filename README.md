@@ -627,9 +627,9 @@ A curated collection of open-source fuzzing tools, grouped by their primary test
 
 ### File
 
-* [AFL++](https://github.com/AFLplusplus/AFLplusplus) ⭐ 6,921 | 🐛 24 | 🌐 C | 📅 2026-11-27 (2019) - A superior fork to Google's AFL with more speed, more and better mutations, more and better instrumentation, and custom module support.
-* [LibAFL](https://github.com/AFLplusplus/LibAFL) ⭐ 2,697 | 🐛 144 | 🌐 Rust | 📅 2026-11-22 (2022) - A Rust framework for building custom fuzzers from reusable components, with support for multiple platforms and scaling across cores and machines.
-* [Driller](https://github.com/shellphish/driller) ⭐ 988 | 🐛 37 | 🌐 Python | 📅 2025-03-24 (2016) - A hybrid fuzzer that augments AFL with selective symbolic execution using angr to generate inputs for paths that fuzzing cannot reach.
+* [AFL++](https://github.com/AFLplusplus/AFLplusplus) ⭐ 6,922 | 🐛 24 | 🌐 C | 📅 2026-12-02 (2019) - A superior fork to Google's AFL with more speed, more and better mutations, more and better instrumentation, and custom module support.
+* [LibAFL](https://github.com/AFLplusplus/LibAFL) ⭐ 2,698 | 🐛 144 | 🌐 Rust | 📅 2026-11-22 (2022) - A Rust framework for building custom fuzzers from reusable components, with support for multiple platforms and scaling across cores and machines.
+* [Driller](https://github.com/shellphish/driller) ⭐ 989 | 🐛 37 | 🌐 Python | 📅 2025-03-24 (2016) - A hybrid fuzzer that augments AFL with selective symbolic execution using angr to generate inputs for paths that fuzzing cannot reach.
 * [Angora](https://github.com/AngoraFuzzer/Angora) ⭐ 958 | 🐛 41 | 🌐 C++ | 📅 2022-07-18 (2018) - A mutation-based coverage guided fuzzer that increases branch coverage by solving path constraints without symbolic execution.
 * [QSYM](https://github.com/sslab-gatech/qsym) ⚠️ Archived (2018) - A concolic execution engine designed for hybrid fuzzing that works with AFL to generate inputs for new execution paths.
 * [WINNIE](https://github.com/sslab-gatech/winnie) ⭐ 575 | 🐛 15 | 🌐 C | 📅 2022-11-28 (2021) - A Windows application fuzzer that combines harness synthesis with fast process cloning to test code beyond graphical interfaces.
@@ -645,8 +645,8 @@ A curated collection of open-source fuzzing tools, grouped by their primary test
 
 ### Kernel
 
-* [syzkaller](https://github.com/google/syzkaller) ⭐ 6,424 | 🐛 662 | 🌐 Go | 📅 2026-12-01 (2015) - An unsupervised coverage-guided kernel fuzzer supporting FreeBSD, Fuchsia, gVisor, Linux, NetBSD, OpenBSD, and Windows.
-* [Trinity](https://github.com/kernelslacker/trinity) ⭐ 909 | 🐛 1 | 🌐 C | 📅 2026-11-30 (2012) - A Linux system call fuzzer that generates semi-intelligent random arguments to syscalls, including valid file descriptors, flags, and range-biased values.
+* [syzkaller](https://github.com/google/syzkaller) ⭐ 6,423 | 🐛 666 | 🌐 Go | 📅 2026-12-01 (2015) - An unsupervised coverage-guided kernel fuzzer supporting FreeBSD, Fuchsia, gVisor, Linux, NetBSD, OpenBSD, and Windows.
+* [Trinity](https://github.com/kernelslacker/trinity) ⭐ 910 | 🐛 1 | 🌐 C | 📅 2026-11-30 (2012) - A Linux system call fuzzer that generates semi-intelligent random arguments to syscalls, including valid file descriptors, flags, and range-biased values.
 * [kAFL](https://github.com/rub-syssec/kafl) ⭐ 596 | 🐛 15 | 🌐 Python | 📅 2019-01-10 (2017) - A hardware-assisted x86-64 VM kernel fuzzing framework with performant VM reloads for finding OS kernel vulnerabilities.
 * [DIFUZE](https://github.com/ucsb-seclab/difuze) ⭐ 387 | 🐛 7 | 🌐 C++ | 📅 2022-04-30 (2017) - An interface-aware fuzzer for Linux kernel drivers that automatically recovers ioctl interfaces via LLVM analysis and generates targeted test cases.
 * [Razzer](https://github.com/compsec-snu/razzer) ⭐ 377 | 🐛 9 | 🌐 C | 📅 2019-07-10 (2019) - A kernel fuzzer that uses static analysis and two-phase fuzzing to detect race conditions and concurrency bugs in Linux kernels.
@@ -663,8 +663,8 @@ A curated collection of open-source fuzzing tools, grouped by their primary test
 * [SyzDirect](https://github.com/seclab-fudan/SyzDirect) ⭐ 43 | 🐛 11 | 📅 2024-05-31 (2023) - A directed greybox fuzzer for reaching target locations in the Linux kernel.
 * [FuzzUSB](https://github.com/purseclab/fuzzusb) ⭐ 38 | 🐛 2 | 🌐 C | 📅 2022-05-11 (2022) - A hybrid stateful fuzzing framework for USB gadget stacks in the Linux kernel.
 * [FuzzNG](https://github.com/BUseclab/FuzzNG) ⭐ 37 | 🐛 1 | 🌐 C++ | 📅 2023-06-05 (2023) - A Linux kernel syscall fuzzer designed to minimize reliance on manually written system call descriptions.
-* [SegFuzz](https://github.com/casys-kaist/segfuzz) ⭐ 32 | 🐛 1 | 🌐 C | 📅 2024-04-02 (2023) - A kernel concurrency fuzzer that uses interleaving segment coverage and mutation-based thread scheduling to discover bugs.
 * [KRACE](https://github.com/sslab-gatech/krace) ⭐ 32 | 🐛 2 | 🌐 Python | 📅 2021-11-15 (2020) - A coverage-guided fuzzing framework that detects data races in kernel file systems by exploring concurrency through multi-threaded syscall sequences.
+* [SegFuzz](https://github.com/casys-kaist/segfuzz) ⭐ 31 | 🐛 1 | 🌐 C | 📅 2024-04-02 (2023) - A kernel concurrency fuzzer that uses interleaving segment coverage and mutation-based thread scheduling to discover bugs.
 * [CountDown](https://github.com/psu-security-universe/countdown) ⭐ 29 | 🐛 0 | 🌐 Go | 📅 2025-06-24 (2024) - A kernel fuzzer that uses shared reference counts to guide syscall sequences toward use-after-free bugs.
 * [DR.FUZZ](https://github.com/secsysresearch/DRFuzz) ⭐ 29 | 🐛 2 | 🌐 C | 📅 2022-05-16 (2022) - A semantic-informed driver fuzzer that tests Linux device drivers without their hardware devices or device emulators.
 * [Moneta](https://github.com/yonsei-sslab/moneta) ⭐ 28 | 🐛 1 | 🌐 C | 📅 2025-03-26 (2025) - A GPU driver fuzzer that recalls execution states captured on real hardware for ex-vivo fuzzing.
@@ -719,7 +719,7 @@ A curated collection of open-source fuzzing tools, grouped by their primary test
 
 ### Hardware & Microarchitecture
 
-* [DifuzzRTL](https://github.com/compsec-snu/difuzz-rtl) ⭐ 102 | 🐛 2 | 🌐 Verilog | 📅 2024-05-27 - A differential fuzz testing approach for CPU verification.
+* [DifuzzRTL](https://github.com/compsec-snu/difuzz-rtl) ⭐ 101 | 🐛 2 | 🌐 Verilog | 📅 2024-05-27 - A differential fuzz testing approach for CPU verification.
 * [MorFuzz](https://github.com/sycuricon/MorFuzz) ⭐ 52 | 🐛 1 | 🌐 Verilog | 📅 2025-04-22 - A generic RISC-V processor fuzzing framework that can efficiently detect software triggerable functional bugs.
 * [SpecFuzz](https://github.com/tudinfse/SpecFuzz) ⭐ 32 | 🐛 0 | 🌐 C++ | 📅 2020-02-20 - A tool that exposes speculative execution paths through software instrumentation so fuzzers can detect Spectre-type vulnerabilities in programs.
 * [Transynther](https://github.com/vernamlab/Medusa) ⭐ 20 | 🐛 0 | 📅 2020-07-14 - Automatically generates and tests building blocks for Meltdown attacks with various faults and microcode assists.
@@ -748,4 +748,4 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._

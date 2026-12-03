@@ -99,11 +99,11 @@
                 "id": 189044704,
                 "language": "C",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-27T03:51:22Z",
+                "last_commit": "2026-12-02T15:12:02Z",
                 "open_issues": 24,
                 "owner": "AFLplusplus",
                 "repo": "AFLplusplus",
-                "stars": 6921,
+                "stars": 6922,
                 "topics": [
                   "afl",
                   "afl-compiler",
@@ -140,7 +140,7 @@
                 "open_issues": 144,
                 "owner": "AFLplusplus",
                 "repo": "LibAFL",
-                "stars": 2697,
+                "stars": 2698,
                 "topics": [
                   "afl",
                   "afl-fuzz",
@@ -172,7 +172,7 @@
                 "open_issues": 37,
                 "owner": "shellphish",
                 "repo": "driller",
-                "stars": 988,
+                "stars": 989,
                 "topics": []
               },
               "first_seen": "2026-09-14T10:58:51.509Z"
@@ -425,10 +425,10 @@
                 "language": "Go",
                 "license": "Apache-2.0",
                 "last_commit": "2026-12-01T12:21:00Z",
-                "open_issues": 662,
+                "open_issues": 666,
                 "owner": "google",
                 "repo": "syzkaller",
-                "stars": 6424,
+                "stars": 6423,
                 "topics": [
                   "fuzz-testing",
                   "fuzzer",
@@ -459,7 +459,7 @@
                 "open_issues": 1,
                 "owner": "kernelslacker",
                 "repo": "trinity",
-                "stars": 909,
+                "stars": 910,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:49.031Z"
@@ -838,27 +838,6 @@
             },
             {
               "node_type": "item",
-              "title": "SegFuzz",
-              "description": "A kernel concurrency fuzzer that uses interleaving segment coverage and mutation-based thread scheduling to discover bugs.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 645787621,
-                "language": "C",
-                "license": null,
-                "last_commit": "2024-04-02T03:59:57Z",
-                "open_issues": 1,
-                "owner": "casys-kaist",
-                "repo": "segfuzz",
-                "stars": 32,
-                "topics": []
-              },
-              "first_seen": "2026-09-14T10:58:51.509Z"
-            },
-            {
-              "node_type": "item",
               "title": "KRACE",
               "description": "A coverage-guided fuzzing framework that detects data races in kernel file systems by exploring concurrency through multi-threaded syscall sequences.",
               "children": [],
@@ -877,6 +856,27 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:49.031Z"
+            },
+            {
+              "node_type": "item",
+              "title": "SegFuzz",
+              "description": "A kernel concurrency fuzzer that uses interleaving segment coverage and mutation-based thread scheduling to discover bugs.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 645787621,
+                "language": "C",
+                "license": null,
+                "last_commit": "2024-04-02T03:59:57Z",
+                "open_issues": 1,
+                "owner": "casys-kaist",
+                "repo": "segfuzz",
+                "stars": 31,
+                "topics": []
+              },
+              "first_seen": "2026-09-14T10:58:51.509Z"
             },
             {
               "node_type": "item",
@@ -1605,7 +1605,7 @@
                 "open_issues": 2,
                 "owner": "compsec-snu",
                 "repo": "difuzz-rtl",
-                "stars": 102,
+                "stars": 101,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:49.031Z"
@@ -1901,7 +1901,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T00:23:48.494Z",
+    "last_updated": "2026-12-03T05:36:46.712Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Fuzzing(or Fuzz Testing) for software security",
